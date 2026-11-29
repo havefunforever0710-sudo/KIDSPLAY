@@ -31528,5 +31528,26 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998982",
         "crawl_time": "2026-11-28T01:45:53"
+    },
+    {
+        "title": "彰化縣立圖書館開館慶—家庭閱讀王爭霸戰",
+        "category": "知性與靜態學習",
+        "activity_date": null,
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "中部",
+        "city": "彰化縣",
+        "registration_date": "11/16上午10時開始報名",
+        "location": "彰化縣立圖書館",
+        "target_age": null,
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "彰化縣立圖書館為慶祝開館，舉辦「家庭閱讀王爭霸戰」活動，旨在鼓勵家庭一同參與閱讀，提升閱讀興趣。報名將於11/16上午10時開放。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54888",
+        "crawl_time": "2026-11-29T00:12:26"
     }
 ];
