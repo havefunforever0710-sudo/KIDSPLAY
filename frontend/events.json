@@ -31548,5 +31548,89 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54888",
         "crawl_time": "2026-11-29T00:12:26"
+    },
+    {
+        "title": "沉浸式體驗展《曾文溪畔的甜蜜柚香及稻香》",
+        "category": "藝文展演",
+        "activity_date": null,
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請洽官網查詢",
+        "location": "蕭壠文化園區 (台南市佳里區六安里六安130號)",
+        "target_age": null,
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "沉浸式體驗展，探索曾文溪畔的柚香與稻香，感受在地文化與自然美景。適合大小朋友一同參與，開啟感官之旅。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2",
+        "crawl_time": "2026-12-01T08:49:09"
+    },
+    {
+        "title": "A11 臺南藝陣館",
+        "category": "在地文化體驗",
+        "activity_date": null,
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請洽官網查詢",
+        "location": "蕭壠文化園區 (台南市佳里區六安里六安130號)",
+        "target_age": null,
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "位於蕭壠文化園區A11館，展示台南在地藝陣文化，透過多元展品帶領民眾認識傳統民俗藝術的精髓。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2",
+        "crawl_time": "2026-12-01T08:49:09"
+    },
+    {
+        "title": "A7 西拉雅平埔文化館",
+        "category": "在地文化體驗",
+        "activity_date": null,
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請洽官網查詢",
+        "location": "蕭壠文化園區 (台南市佳里區六安里六安130號)",
+        "target_age": null,
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "位於蕭壠文化園區A7館，專注於西拉雅平埔族的文化展示，深入介紹其歷史、習俗與生活方式，提供文化探索之旅。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2",
+        "crawl_time": "2026-12-01T08:49:09"
+    },
+    {
+        "title": "臺灣文化路徑推動計畫：臺南糖業文化路徑-糖與時光的複層記憶",
+        "category": "在地文化體驗",
+        "activity_date": null,
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請洽官網查詢",
+        "location": "蕭壠文化園區 (台南市佳里區六安里六安130號)",
+        "target_age": null,
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "展示台灣文化路徑推動計畫中的台南糖業文化路徑，透過糖的故事，帶領民眾回顧與糖業相關的歷史記憶與文化發展。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2",
+        "crawl_time": "2026-12-01T08:49:09"
     }
 ]

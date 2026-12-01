@@ -1,5 +1,5 @@
 {
-    "last_index": 94,
+    "last_index": 99,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -804,7 +804,8 @@
             "https://soulangh.tnc.gov.tw/index.php?inter=news&id=11&did=355",
             "https://soulangh.tnc.gov.tw/",
             "https://soulangh.tnc.gov.tw/index.php?inter=news&id=11&did=364",
-            "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&id=135&type=1&kind=current"
+            "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&id=135&type=1&kind=current",
+            "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2"
         ],
         "https://tyart.tnc.gov.tw/": [
             "https://tyart.tnc.gov.tw/index.php?inter=program&period=real&id=261",
