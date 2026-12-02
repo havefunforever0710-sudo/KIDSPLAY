@@ -31632,5 +31632,72 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://soulangh.tnc.gov.tw/index.php?inter=exhibition&type=2",
         "crawl_time": "2026-12-01T08:49:09"
+    },
+    {
+        "title": "臺北天文館寒假天文營",
+        "category": "10.長天數營隊",
+        "activity_date": "12月4日9時至12月7日12時開放網路報名",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "12月4日9時至12月7日12時開放網路報名，12月8日以電腦亂數抽籤並公布錄取名單",
+        "location": "臺北市立天文科學教育館（臺北市士林區基河路363號）",
+        "target_age": "國中小學生（包含國小一二年級、國小三四年級、少年等）",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "臺北天文館舉辦寒假天文營，包含國小一二年級、三四年級、少年天文營及墾丁野外觀測天文營等，結合藝術與科學，提供豐富有趣的天文課程及觀星活動。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=86C2BBD37F5B341B",
+        "crawl_time": "2026-12-02T15:24:16"
+    },
+    {
+        "title": "天文親子營【星座】",
+        "category": "6.知性與靜態學習",
+        "activity_date": "第 1 梯次：12月 12日（六）08:50-16:30。第 2 梯次：12月 13日（日）08:50-16:30。",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "recurring_days": [
+            6,
+            0
+        ],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "一般民眾：12月 8日（二）09:00 起開放網路報名；臺北市低收入家庭：12月 8日（二）10:00 起撥打電話報名。",
+        "location": "臺北市士林區基河路363號 (臺北市立天文科學教育館)",
+        "target_age": "國小一年級以上親子",
+        "age_groups": [
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "天文親子營透過展示場導覽、主題課程，帶領親子認識星座及天文新知，還有星座盤手作DIY、觀賞宇宙劇場與立體劇場影片，並搭乘宇宙探險車，內容豐富有趣。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=907667358451A206",
+        "crawl_time": "2026-12-02T15:24:16"
+    },
+    {
+        "title": "新住民親子活動",
+        "category": "6.知性與靜態學習",
+        "activity_date": "12月19日（六）08:50-12:00",
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-19",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "12月2日（三）09:00起開放網路登錄，額滿為止。",
+        "location": "臺北市立天文科學教育館 (111013 臺北市士林區基河路363號)",
+        "target_age": "小學一年級以上學童",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "臺北市立天文科學教育館為設籍臺北市新住民親子規劃的活動，內容包含太陽系行星及行星徽章DIY、欣賞宇宙劇場影片、展示場導覽及搭乘宇宙探險等，歡迎親子一同探索天文科學。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=C4852AAF0FFBF083",
+        "crawl_time": "2026-12-02T15:24:16"
     }
 ]
