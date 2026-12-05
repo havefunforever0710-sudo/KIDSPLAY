@@ -1,5 +1,5 @@
 {
-    "last_index": 6,
+    "last_index": 11,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -99,7 +99,8 @@
             "https://www.nmmba.gov.tw/ActiveShow_D_Cus.aspx?n=33D045D1594ED637&sms=00C15C8CDECA96C3",
             "https://www.nmmba.gov.tw/News_Content.aspx?n=FF40572369107C6E&s=3F198EE2426AF7A9",
             "https://www.nmmba.gov.tw/News_Content.aspx?n=8929A8F90C63BDDF&s=EB4E61A6666493EC",
-            "https://www.nmmba.gov.tw/News.aspx?n=AAF333914F15A63E&sms=AD9EC27AC49C5C7E"
+            "https://www.nmmba.gov.tw/News.aspx?n=AAF333914F15A63E&sms=AD9EC27AC49C5C7E",
+            "https://www.nmmba.gov.tw/News_Content.aspx?n=8929A8F90C63BDDF&s=BB236A323135C174"
         ],
         "https://www.nmmst.gov.tw/": [
             "https://nmmst.fonticket.com/ticket/9nxGMZgE19XgYq1l",
@@ -114,10 +115,13 @@
             "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10634",
             "https://www.nmmst.gov.tw/chhtml/newsdetail/556/11056",
             "https://www.nmmst.gov.tw/chhtml/newsdetail/556/10891",
-            "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795"
+            "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795",
+            "https://www.nmmst.gov.tw/chhtml//actionlist/556/68/558",
+            "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795/0"
         ],
         "https://www.tfam.museum/": [
-            "https://www.tfam.museum/kid/"
+            "https://www.tfam.museum/kid/",
+            "https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?id=816&ddlLang=zh-tw"
         ],
         "https://www.ntmofa.gov.tw/": [
             "https://event.culture.tw/NTMOFA",
@@ -129,7 +133,9 @@
             "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60148",
             "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60118",
             "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60142",
-            "https://www.ntmofa.gov.tw/News_Actives_photo.aspx?n=1462&sms=11893"
+            "https://www.ntmofa.gov.tw/News_Actives_photo.aspx?n=1462&sms=11893",
+            "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60150",
+            "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60184"
         ],
         "https://www.tnam.museum/": [
             "https://www.tnam.museum/event/detail/722",
@@ -137,7 +143,8 @@
             "https://www.tnam.museum/event/detail/732",
             "https://www.tnam.museum/event/current",
             "https://www.tnam.museum/event/detail/749",
-            "https://www.tnam.museum/event/detail/755"
+            "https://www.tnam.museum/event/detail/755",
+            "https://www.tnam.museum/exhibition/detail/718"
         ],
         "https://www.kmfa.gov.tw/": [
             "https://www.kmfa.gov.tw/Exhibition.aspx",
