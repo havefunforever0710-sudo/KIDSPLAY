@@ -32038,5 +32038,47 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tnam.museum/exhibition/detail/718",
         "crawl_time": "2026-12-05T01:30:14"
+    },
+    {
+        "title": "陶博館第26週年館慶活動：發現精彩—兒童特展導覽",
+        "category": "藝文展演",
+        "activity_date": "115月11月28日 (六) 及 12月6日 (日) 下午 15:00-15:40",
+        "start_date": "2026-11-28",
+        "end_date": "2026-12-06",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "115年11月16日(一)早上10點起「陶瓷學院」開放線上報名，額滿為止。",
+        "location": "新北市立鶯歌陶瓷博物館 3樓特展室 (新北市鶯歌區文化路200號)",
+        "target_age": "國小3至6年級兒童",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "為國小3至6年級兒童規劃的特展導覽場次，以「2026臺灣國際陶藝雙年展」為主題，透過導覽與作品互動，帶領孩子探索當代陶藝。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J149336017112545740&sid=0Q316418779507872025",
+        "crawl_time": "2026-12-06T00:45:07"
+    },
+    {
+        "title": "陶博館第26週年館慶活動：手感時光—陶藝體驗「喵咪詠嘆調」",
+        "category": "手作DIY與才藝",
+        "activity_date": "115年12月12日 (六) 、 12月13日 (日)",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-13",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "115年11月24日(二)早上10點起於陶瓷學院線上開放報名。",
+        "location": "新北市立鶯歌陶瓷博物館 B2陶藝研習室 (新北市鶯歌區文化路200號)",
+        "target_age": "10歲以上民眾",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "推出館慶限定陶藝體驗課程「喵咪詠嘆調」，感受貓咪與陶土的美麗相遇，體驗手作樂趣，為耶誕佳節增添溫馨氣息。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J149336017112545740&sid=0Q316418779507872025",
+        "crawl_time": "2026-12-06T00:45:07"
     }
 ];
