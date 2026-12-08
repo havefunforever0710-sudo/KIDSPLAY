@@ -32101,5 +32101,260 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tnpl.tn.edu.tw/za5180742576230042940/n1Content",
         "crawl_time": "2026-12-07T00:54:34"
+    },
+    {
+        "title": "2027第四十五屆大墩陽光冬令營",
+        "category": "10.長天數營隊",
+        "activity_date": "116年1月21日至2月3日",
+        "start_date": "2027-01-21",
+        "end_date": "2027-02-03",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "臺中市",
+        "registration_date": "請至活動報名網址報名：http://www.sng.idv.tw，全國服務專線：（04）37007883",
+        "location": "詳見中華大墩教育推廣協會活動網頁",
+        "target_age": "國小、國高中",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "中華大墩教育推廣協會舉辦冬令營，包含勇闖大墩王國（烘焙X獸醫X魔術）、麥塊程式遊戲設計營、無人機科技營、韓流KPOP街舞營、籃球運動營及森林探索過夜營等多樣化營隊。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.library.taichung.gov.tw/latestevent/details?Parser=9,3,40,27,,,1996",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【總館】12/26聖誕節【聖誕劇場開演】繪本閱讀活動x魔幻劇場箱DIY",
+        "category": "手作DIY與才藝",
+        "activity_date": "115年12月26日(星期六)10:00-12:00",
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-26",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "採線上報名，需於「閱讀存摺」扣點20點。報名連結 https://gov.tw/zkb",
+        "location": "臺中市立圖書館總館 B1多媒體講堂（臺中市西屯區中科路2201號）",
+        "target_age": "小一以上親子雙人組參加",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "臺中市立圖書館總館舉辦聖誕主題繪本說故事及魔幻劇場箱DIY活動，邀請小一以上親子雙人組親手製作聖誕主題魔幻劇場箱，結合閱讀與手作體驗，創造溫暖的節慶回憶。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,26688,,,,,1",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【總館】12月份雲朵下的故事圈圈說故事活動",
+        "category": "藝文展演",
+        "activity_date": "2026-12-02 ~ 2026-12-30",
+        "start_date": "2026-12-02",
+        "end_date": "2026-12-30",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "詳見臺中市立圖書館網站或現場參與",
+        "location": "總館 西屯區中科路2201號",
+        "target_age": "一般對象",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "臺中市立圖書館總館舉辦12月份雲朵下的故事圈圈說故事活動，歡迎家長帶領孩子一同參與聽故事。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,27154,,,,,1",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "[兒童玩具圖書館] 【永續玩-吸管玩具聖誕老公公與風車】I需事先報名I",
+        "category": "手作DIY與才藝",
+        "activity_date": "2026/12/19 (週六)",
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-19",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "2026-12-03 12:00～2026-12-17 12:00 (網路報名，名額15組親子)",
+        "location": "八德區 兒童玩具圖書館 木偶人的玩具創作室（桃園市八德區重慶街36號）",
+        "target_age": "4歲以上",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "桃園市立圖書館兒童玩具圖書館舉辦的永續手作課程，運用吸管等簡單素材，帶領大小朋友動手製作可愛的聖誕老公公與趣味風車，體驗環保手作的樂趣與資源再利用概念。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10311",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【八德區-景雲分館】3D列印筆 閃閃發光聖誕樹",
+        "category": "8.科技與創客",
+        "activity_date": "2026-12-12 14:00 ~ 2026-12-12 16:00",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-12",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "2026-11-02 00:00～2026-12-10 23:59",
+        "location": "八德區 / 景雲分館 1樓研習室（桃園市八德區廣福路218號）",
+        "target_age": "國小以上",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "介紹3D列印筆操作與使用說明，結合聖誕節主題，搭配LED燈和設計裝飾小物，讓小朋友動手做出閃閃發光的聖誕樹。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10143",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【八德區-景雲分館】1/9(六)14:00-16:00新春玩墨過好年·創意春聯",
+        "category": "手作DIY與才藝",
+        "activity_date": "2027-01-09 14:00 ～ 2027-01-09 16:00",
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-09",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "2026-12-04 00:00～2026-12-31 16:00",
+        "location": "八德區 / 景雲分館 1樓研習室（桃園市八德區廣福路218號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "從簡單有趣的毛筆體驗開始，帶領大家認識書寫的節奏與變化，完成小斗方單字春聯及創意合體字春聯，即使沒有書法基礎也能輕鬆參與，把滿滿年味與祝福帶回家。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10402",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【泰山分館】116年新春活動-2/10(三)洋洋得意羊毛氈吊飾手作活動",
+        "category": "手作DIY與才藝",
+        "activity_date": "2027-02-10 10:00~12:00",
+        "start_date": "2027-02-10",
+        "end_date": "2027-02-10",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "1/28(四)上午10點開放網路報名，額滿為止",
+        "location": "泰山分館研習教室(新北市泰山區全興路212號5樓)",
+        "target_age": "一般讀者",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "泰山分館舉辦新春羊毛氈吊飾手作體驗活動，邀請講師帶領民眾認識羊毛氈材料及製作技巧，創作具有新春節慶意象的吊飾，增添節慶氣氛並培養創造力。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://atpass.ntpclib.gov.tw/activities/detail?svcId=8e109e8bb57a4b44b21e31c34db87dba&cntId=0690510205684a2880c2216977a444d3",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【泰山分館】116年寒假主題活動-2/13(六)嘉年華謝肉節-創意面具",
+        "category": "藝文展演",
+        "activity_date": "2027-02-13 10:00 ~ 12:00",
+        "start_date": "2027-02-13",
+        "end_date": "2027-02-13",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "1/31(日)上午10點開放網路報名，額滿為止",
+        "location": "泰山分館研習教室(泰山區全興路212號5樓)",
+        "target_age": "國小學童、親子組20組",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "帶領大小朋友認識捷克謝肉節的文化故事，並以動物面具為主題進行手作彩繪，體驗異國文化樂趣，培養創意與美感。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://atpass.ntpclib.gov.tw/activities/detail?svcId=8e109e8bb57a4b44b21e31c34db87dba&cntId=bc66f723cb87408b95e5a0b5f2b0014e",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "【石門、萬里、三芝分館】116年「捷克奇『閱』記」寒假閱讀活動",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "2027-01-23 ~ 2027-01-30",
+        "start_date": "2027-01-23",
+        "end_date": "2027-01-30",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "電話/臨櫃/網路報名",
+        "location": "新北市立圖書館石門分館、萬里分館、三芝分館",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "新北市圖石門、萬里、三芝分館推出寒假閱讀活動，帶領孩子探索捷克文化、節慶與藝術。包含音樂創作、咕卡手作及彩蛋彩繪，啟發好奇心與創造力。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://atpass.ntpclib.gov.tw/activities/detail?svcId=8e109e8bb57a4b44b21e31c34db87dba&cntId=9e54d155525d422dad0e96c322e5b953",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "總館兒童室、小小世界「聖誕閱讀大冒險」",
+        "category": "6.知性與靜態學習",
+        "activity_date": "12月7日至12月27日",
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-27",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "活動期間至現場參與完成任務並扣除閱讀存摺點數20點兌換",
+        "location": "總館B1兒童室及B2小小世界外文圖書館（臺北市大安區建國南路2段125號地下1、2樓）",
+        "target_age": "一般民眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "聖誕老人把書搞丟了，小精靈玩躲貓貓！邀請大小朋友化身小小偵探，完成4個聖誕小任務及閱讀存摺點數20點，即可至總館B1兒童室兌換精美好禮1份。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&sms=9D72E82EC16F3E64&s=834E99E2B522B6F1",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "民生分館「紙上聖誕派對：聽故事、做手工書的溫馨時光」親子講座",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "12月12日（六）上午10時至12時",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-12",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "至民生分館服務臺或電話（02）27138083報名，名額20人，額滿為止。",
+        "location": "民生分館5樓視聽室（松山區敦化北路199巷5號5樓）",
+        "target_age": "限親子報名",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "民生分館邀請知名作家暨手工書推廣人王淑芬老師舉辦親子講座，帶領大小朋友一起聽聖誕故事、動手做聖誕手工書，創造美好的聖誕回憶。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://tpml.gov.taipei/News_Content.aspx?n=D86E817AA7D0F758&sms=9D72E82EC16F3E64&s=62B8219281D3B08C",
+        "crawl_time": "2026-12-08T06:20:46"
+    },
+    {
+        "title": "大同分館「小小館員過聖誕」林老師說故事活動",
+        "category": "藝文展演",
+        "activity_date": "12月19日（六）下午2時30分至4時",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "11月25日（三）至12月14日（一），親子或祖孫2人一組，共20組，採抽籤方式決定",
+        "location": "大同分館B1樂齡學習中心",
+        "target_age": "幼稚園至小學",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "邀請小朋友變身「小小館員」一起來圖書館過聖誕！跟著林老師聽聖誕故事、做美勞、玩遊戲，享受溫馨又歡樂的家庭時光。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&sms=9D72E82EC16F3E64&s=652C1A5E71CC5422",
+        "crawl_time": "2026-12-08T06:20:46"
     }
 ]
