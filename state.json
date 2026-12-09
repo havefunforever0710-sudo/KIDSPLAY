@@ -1,5 +1,5 @@
 {
-    "last_index": 26,
+    "last_index": 31,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -358,7 +358,8 @@
             "https://activity.nlpi.edu.tw/Active_Content.aspx?n=3&ss=F9BB0EF4B6151FA3"
         ],
         "https://www.ntl.edu.tw/": [
-            "https://www.ntl.edu.tw/wSite/ct?xItem=98856&ctNode=3194&mp=1"
+            "https://www.ntl.edu.tw/wSite/ct?xItem=98856&ctNode=3194&mp=1",
+            "https://www.ntl.edu.tw/ct?xItem=95109&ctNode=2796&mp=1"
         ],
         "https://www.tapo.gov.taipei/": [
             "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=88738D4E97B7429C",
@@ -370,7 +371,10 @@
             "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=81B65683F9BB0404",
             "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=90C1CFBC5C345D21",
             "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=FAFCE637ED00D70F",
-            "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=9EC6E6412F27F5F7"
+            "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=9EC6E6412F27F5F7",
+            "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=57F98784AE94CB2B",
+            "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=0B13B98F4B1049ED",
+            "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=1C499E8ADB73A87B"
         ],
         "https://www.npac-weiwuying.org/": [
             "https://www.npac-weiwuying.org/?nomiss=%E6%9C%80%E6%96%B0%E6%B4%BB%E5%8B%95",
