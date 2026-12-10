@@ -1,5 +1,5 @@
 {
-    "last_index": 31,
+    "last_index": 36,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -415,12 +415,17 @@
             "https://www.songshanculturalpark.org/exhibition/activity/15943a3a-5f00-4d6c-a5e5-69a277d1ea5c",
             "https://www.songshanculturalpark.org/exhibition/activity/7debe01f-7b55-41d1-ad9f-fa7514526fcc",
             "https://www.songshanculturalpark.org/exhibition/activity/37478e08-b215-4744-a1b9-3050f2120bb2",
-            "https://www.songshanculturalpark.org/exhibition/activity/5612490a-b8cc-4041-9a63-091be13ec857"
+            "https://www.songshanculturalpark.org/exhibition/activity/5612490a-b8cc-4041-9a63-091be13ec857",
+            "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+            "https://www.songshanculturalpark.org/exhibition/activity/da073ea2-ee4e-4b3b-94c0-88b224ad6606",
+            "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d"
         ],
         "https://www.huashan1914.com/": [
             "https://www.huashan1914.com/exhibition/幾米25週年活動！《幾米快閃店》、《與幾米頭碰頭》全境式沉浸互動展華山登場",
             "https://sifintaipei.com.tw/",
-            "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展"
+            "https://www.huashan1914.com/exhibition/《與幾米頭碰頭》全境式沉浸互動展",
+            "https://www.huashan1914.com/exhibition/%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95",
+            "https://www.huashan1914.com/exhibition/%E5%9C%8B%E5%AE%B6%E5%9C%B0%E7%90%86%E5%BD%B1%E5%83%8F%E6%96%B9%E8%88%9F20%E9%80%B1%E5%B9%B4%E7%89%B9%E5%B1%95"
         ],
         "https://pier2.org/": [
             "https://pier2.org/campusdiscount/",
@@ -442,7 +447,10 @@
             "https://www.ttdac.taichung.gov.tw/nc5747528526064455651/ncArticleContent",
             "https://www.ttdac.taichung.gov.tw/nc5504230897244754299/ncArticleContent",
             "https://www.ttdac.taichung.gov.tw/na4700118767679823531/naArticleContent",
-            "https://www.ttdac.taichung.gov.tw/nc4737881674671717944/ncArticleContent"
+            "https://www.ttdac.taichung.gov.tw/nc4737881674671717944/ncArticleContent",
+            "https://www.ttdac.taichung.gov.tw/nc5267603638861119682/ncArticleContent",
+            "https://www.ttdac.taichung.gov.tw/nc5180616820596583176/ncArticleContent",
+            "https://www.ttdac.taichung.gov.tw/nc5237316233348797776/ncArticleContent"
         ],
         "https://www.huludun.taichung.gov.tw/": [
             "https://www.huludun.taichung.gov.tw/active/index-1.asp?Parser=99,8,40,,,,158857,3",
@@ -454,7 +462,8 @@
             "https://www.huludun.taichung.gov.tw/news/index-1.asp?Parser=9,5,223,,,,5274",
             "https://www.huludun.taichung.gov.tw/active/index.asp?Parser=99,8,40,,,,,3",
             "https://www.huludun.taichung.gov.tw/active/index-1.asp?Parser=99,8,40,,,,159236,1",
-            "https://www.huludun.taichung.gov.tw/news/index-1.asp?Parser=9,5,30,,,,5298"
+            "https://www.huludun.taichung.gov.tw/news/index-1.asp?Parser=9,5,30,,,,5298",
+            "https://www.huludun.taichung.gov.tw/active/index-1.asp?Parser=99,8,40,,,,160386,3"
         ],
         "https://chiayiartmuseum.chiayi.gov.tw/": [
             "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&sms=14831&s=940520",

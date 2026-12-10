@@ -32453,5 +32453,196 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=1C499E8ADB73A87B",
         "crawl_time": "2026-12-09T03:59:45"
+    },
+    {
+        "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+        "category": "藝文展演",
+        "activity_date": "2026.12.25 (五) - 2027.03.28 (日)",
+        "start_date": "2026-12-25",
+        "end_date": "2027-03-28",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請至指定售票網址購票或現場購票",
+        "location": "松山文創園區 2F 多功能展演廳 (110055 台北市信義區光復南路133號)",
+        "target_age": "未滿 12 歲兒童不可單獨入場，須成人持票陪同入場",
+        "age_groups": [
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "為紀念《排球少年!!》動畫開播10週年，透過巨型螢幕及震撼音效打造沉浸式展覽，帶領觀眾重溫熱血名場面、角色專區、各校專區及首度公開的原創繪圖。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "STAYREAL PARK 擁抱公園",
+        "category": "藝文展演",
+        "activity_date": "2026/11/19（四）– 2026/12/7（一）",
+        "start_date": "2026-11-19",
+        "end_date": "2026-12-07",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免費入場",
+        "location": "松山文創園區 藝境空間 E202 及 椰林口（台北市信義區光復南路133號）",
+        "target_age": "無年齡限制",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "STAYREAL 推出全新展覽《STAYREAL PARK 擁抱公園－逐夢花園》，結合 5 米高蜜蜂蔔蔔藝術裝置、繽紛花藝場景及趣味互動體驗，邀請大家一同走進療癒花園探索。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/da073ea2-ee4e-4b3b-94c0-88b224ad6606",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "THE ZODIAC｜十二生肖展",
+        "category": "2.藝文展演",
+        "activity_date": "2026.11.26（四）— 2027.01.31（日）",
+        "start_date": "2026-11-26",
+        "end_date": "2027-01-31",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "現場免費參觀",
+        "location": "松山文創園區 S101 藝思空間 (110055 台北市信義區光復南路133號)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "松山文創園區舉辦「THE ZODIAC｜十二生肖展」，以「祝福的藝術」為核心，融合吉祥文化與國際設計，展現生肖多元創意美學，帶領大小朋友共赴一場跨越文化與美學的生肖之約。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "《與幾米頭碰頭》全境式沉浸互動展",
+        "category": "藝文展演",
+        "activity_date": "2026.12.24 (四) ~ 2027.2.14 (日)",
+        "start_date": "2026-12-24",
+        "end_date": "2027-02-14",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "預售期間：2026.11.01~2026.12.23，展覽期間：2026.12.24~2027.02.14 現場或購票平台購票",
+        "location": "華山1914文化創意產業園區 東3A館 (Magic Box 數位故事館)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "幾米作品首度全境式沉浸呈現！結合五面投影、三面互動與聲光設計，以《頭碰頭說說話》為核心串聯經典作品，帶領觀眾走入繪本世界，成為故事參與者。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.huashan1914.com/exhibition/%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "國家地理影像方舟20週年特展",
+        "category": "藝文展演",
+        "activity_date": "2026.12.25 ~ 2027.04.06",
+        "start_date": "2026-12-25",
+        "end_date": "2027-04-06",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請參閱活動官網",
+        "location": "東2C館 / 東2D館 (台北市中正區八德路一段一號 華山1914文化創意產業園區)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "國家地理影像方舟20周年特展首度登台！透過攝影師 Joel Sartore 震撼人心的珍稀物種影像，近距離認識生物多樣性，開啟一場關於自然、保育與未來的探索之旅。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.huashan1914.com/exhibition/%E5%9C%8B%E5%AE%B6%E5%9C%B0%E7%90%86%E5%BD%B1%E5%83%8F%E6%96%B9%E8%88%9F20%E9%80%B1%E5%B9%B4%E7%89%B9%E5%B1%95",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "羊毛氈-羊咩咩不倒翁",
+        "category": "手作DIY與才藝",
+        "activity_date": "2027-01-09(六) 09時30分 ~ 2027-01-09(六) 11時30分",
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-09",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "2026-11-05 ~ 2027-01-03 現場報名",
+        "location": "B1藝享空間 (411012 臺中市太平區大興路201號 臺中市屯區藝文中心)",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "迎接新年，一起用羊毛氈戳出療癒又討喜的「羊咩咩不倒翁」！透過羊毛氈戳刺、塑形與細節裝飾，親手完成充滿年節氣氛的小羊不倒翁。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ttdac.taichung.gov.tw/nc5267603638861119682/ncArticleContent",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "🍭甜甜聖誕．童話派對🍬夢幻登場！",
+        "category": "7.節慶市集與綜合",
+        "activity_date": "2026-11-20(五) 08時00分 ~ 2026-12-31(四) 17時00分",
+        "start_date": "2026-11-20",
+        "end_date": "2026-12-31",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "免費參觀，部分系列活動（如手作DIY等）請依內文說明或現場參與",
+        "location": "1F大廳及臺中市屯區藝文中心 (411012 臺中市太平區大興路201號)",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "屯區藝文中心化身為糖果樂園，打造3公尺高的糖果聖誕樹與夢幻甜點場景！活動包含手作DIY、英語故事屋、聖誕音樂派對、喜劇表演、電影欣賞及美照抽獎活動，邀請大小朋友一同歡度溫馨聖誕。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ttdac.taichung.gov.tw/nc5180616820596583176/ncArticleContent",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "2027咩一天",
+        "category": "手作DIY與才藝",
+        "activity_date": "116年1月10日(星期日) 上午10-12時",
+        "start_date": "2027-01-10",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "屯區藝文中心一樓服務台繳費報名 (不接受電話及網路報名)，名額30名，額滿為止",
+        "location": "B1藝享空間 (臺中市太平區大興路201號)",
+        "target_age": "每組以1位大人+1位小朋友為限",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "新的一年，讓可愛羊陪伴著每一天！結合2027數字元素、節慶小福物與粉嫩童趣配色，透過黏土捏塑、配件搭配與色彩創作，打造專屬於自己的桌上萬年曆手作小擺飾。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ttdac.taichung.gov.tw/nc5237316233348797776/ncArticleContent",
+        "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "2026森林小孩舞蹈團年度展演",
+        "category": "藝文展演",
+        "activity_date": "12/13(日) 15:30",
+        "start_date": "2026-12-13",
+        "end_date": "2026-12-13",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "免費索票(請洽: 0963-737307)",
+        "location": "葫蘆墩文化中心 演奏廳 (420216臺中市豐原區圓環東路782號)",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "森林小孩舞蹈團以多元舞蹈風格為主軸，融合芭蕾、現代舞、民族舞蹈及流行舞等不同形式，呈現孩子們純真而充滿生命力的舞蹈世界，邀請觀眾感受藝術帶來的感動與美好。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.huludun.taichung.gov.tw/active/index-1.asp?Parser=99,8,40,,,,160386,3",
+        "crawl_time": "2026-12-10T08:01:31"
     }
 ];
