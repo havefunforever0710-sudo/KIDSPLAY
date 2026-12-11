@@ -32644,5 +32644,113 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.huludun.taichung.gov.tw/active/index-1.asp?Parser=99,8,40,,,,160386,3",
         "crawl_time": "2026-12-10T08:01:31"
+    },
+    {
+        "title": "《鬧熱滾滾咱的城市》 2026 校園藝術扎根計畫成果展",
+        "category": "藝文展演",
+        "activity_date": "115-12-01 ~ 115-12-13",
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-13",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "嘉義市",
+        "registration_date": "請參閱嘉義市立美術館參觀資訊，免費參觀",
+        "location": "嘉義市立美術館 4樓文化沙龍 (60045嘉義市西區廣寧街101號)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "本展為嘉義市立美術館2026年校園藝術扎根計畫之學生創作成果展，由中南部五位藝術家帶領五所學校學生，以「鬧熱滾滾咱的城市」為題，透過聲音、植物、路徑、窗景與城市色彩等多元媒材創作，展現學生對家鄉嘉義的獨特印象與觀察。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&sms=14831&s=960704",
+        "crawl_time": "2026-12-11T09:33:18"
+    },
+    {
+        "title": "2027臺灣戲曲藝術節",
+        "category": "藝文展演",
+        "activity_date": "2027/04/16-2027/06/13",
+        "start_date": "2027-04-16",
+        "end_date": "2027-06-13",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請至臺灣戲曲中心官網查詢",
+        "location": "臺灣戲曲中心（臺北市士林區文林路751號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "2027臺灣戲曲藝術節標定時空，以1930年代文化自覺運動帶起的新舊劇衝突為起點，展現新劇運動與舊劇復甦的歷史脈絡與當代對話。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://tttc.ncfta.gov.tw/home/zh-tw/seriesactivities?offset=0&limit=4&query=%7B%22groupCategory%22:%5B%22%E8%87%BA%E7%81%A3%E6%88%B2%E6%9B%B2%E8%97%9D%E8%A1%93%E7%AF%80%22%5D%7D&sort=startDate&order=asc",
+        "crawl_time": "2026-12-11T09:33:18"
+    },
+    {
+        "title": "2026臺灣戲曲藝術節",
+        "category": "藝文展演",
+        "activity_date": "2026/04/11-2026/06/14",
+        "start_date": "2026-04-11",
+        "end_date": "2026-06-14",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請至臺灣戲曲中心官網查詢",
+        "location": "臺灣戲曲中心（臺北市士林區文林路751號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "以「純棉與混種」作為策展標題，重新確認台灣戲曲發展過程內部斑雜的自我認同，呈現跨領域、去邊界、物種雜交生態相的未來可能。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://tttc.ncfta.gov.tw/home/zh-tw/seriesactivities?offset=0&limit=4&query=%7B%22groupCategory%22:%5B%22%E8%87%BA%E7%81%A3%E6%88%B2%E6%9B%B2%E8%97%9D%E8%A1%93%E7%AF%80%22%5D%7D&sort=startDate&order=asc",
+        "crawl_time": "2026-12-11T09:33:18"
+    },
+    {
+        "title": "聽石頭說故事！黃金博物館「說石話」特展",
+        "category": "藝文展演",
+        "activity_date": "2026-08-15 ~ 2026-09-20",
+        "start_date": "2026-08-15",
+        "end_date": "2026-09-20",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "現場參觀，8月15日至23日填寫學習單可拿好禮",
+        "location": "新北市立黃金博物館（新北市瑞芳區金光路8號）",
+        "target_age": "適合親子共學，未滿12歲國民憑證件免費入館",
+        "age_groups": [
+            "0-3歲",
+            "4-6歲",
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "黃金博物館舉辦「說石話—石頭的身世與故事」特展，結合地球科學、考古與產業史，展出國內外珍稀礦物與玉器。暑期更推出填學習單拿好禮活動，適合親子一同共學。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q306396370646040285",
+        "crawl_time": "2026-12-11T09:33:18"
+    },
+    {
+        "title": "黃金博物館「金秋遊礦山」系列活動",
+        "category": "節慶市集與綜合",
+        "activity_date": "9月25日至28日",
+        "start_date": "2026-09-25",
+        "end_date": "2026-09-28",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "現場參與或活動期間至現場領取學習單",
+        "location": "新北市立黃金博物館（新北市瑞芳區金光路8號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "新北市立黃金博物館推出「金秋遊礦山」中秋與教師節連假活動，包含金秋出任務抽和菓子、礦山故事時間親子共讀、老客運打卡、拓印明信片DIY及街頭藝人表演，歡迎親子同遊。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q306403841318020779",
+        "crawl_time": "2026-12-11T09:33:18"
     }
 ];
