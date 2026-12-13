@@ -1,5 +1,5 @@
 {
-    "last_index": 46,
+    "last_index": 51,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -551,7 +551,9 @@
             "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60157",
             "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60195",
             "https://www.nmtl.gov.tw/News_Actives_photo.aspx?n=3825&sms=13367",
-            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60132"
+            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60132",
+            "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=266197",
+            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60213"
         ],
         "https://thcdc.hakka.gov.tw/": [
             "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/12420/153221/167679/",
@@ -577,7 +579,8 @@
             "https://thcdc.hakka.gov.tw/12205/12219/12218/171740/post",
             "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/12420/153221/175389/",
             "https://thcdc.hakka.gov.tw/12205/12214/12215/175884/post",
-            "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/28646/172189/"
+            "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/28646/172189/",
+            "https://thcdc.hakka.gov.tw/12205/12219/12218/175340/post"
         ],
         "https://ssl.thcp.org.tw/": [
             "https://ssl.thcp.org.tw/events/1630",
@@ -610,7 +613,9 @@
         "https://www.suhopaper.org.tw/": [
             "https://www.suhopaper.org.tw/index.php?route=information/information&information_id=94",
             "https://www.suhopaper.org.tw/index.php?route=information/information&information_id=98",
-            "https://www.suhopaper.org.tw/new_exhibition"
+            "https://www.suhopaper.org.tw/new_exhibition",
+            "https://www.suhopaper.org.tw/線上活動報名",
+            "https://www.suhopaper.org.tw/index.php?route=information/information&information_id=112"
         ],
         "https://hotspringmuseum.taipei/": [],
         "https://discovery.gov.taipei/": [],

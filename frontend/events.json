@@ -32856,5 +32856,111 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60384",
         "crawl_time": "2026-12-12T09:59:44"
+    },
+    {
+        "title": "兒童文學12月講座│為臺灣創作永不止息的故事：繪本與少年小說的創作奧祕",
+        "category": "藝文展演",
+        "activity_date": "2026/12/27 14:00 ~ 16:00",
+        "start_date": "2026-12-27",
+        "end_date": "2026-12-27",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請點選網頁連結報名",
+        "location": "國立臺灣文學館一樓文學沙龍（700005 臺南市中西區中正路(湯德章大道)1號）",
+        "target_age": "對兒童文學、繪本與少年小說創作有興趣者",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "邀請中華民國兒童文學學會理事長黃惠鈴老師主講，分享如何以臺灣文化為本，將日常珍貴美好轉化為動人故事，帶領聽眾從童話與少年小說看見孩子的內心世界。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=266197",
+        "crawl_time": "2026-12-13T07:51:21"
+    },
+    {
+        "title": "「掀冊ê人」數位閱讀 × 手作體驗推廣活動",
+        "category": "手作DIY與才藝",
+        "activity_date": "2026/12/20 10:00 ~ 2026/12/20 11:30",
+        "start_date": "2026-12-20",
+        "end_date": "2026-12-20",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "2026/12/09 17:00 ~ 2026/12/20 12:00 (名額30人，採事先報名)",
+        "location": "國立臺灣文學館第一會議室及1樓常設展 (700005 臺南市中西區中正路1號)",
+        "target_age": "一般民眾，兒童須由成人陪同",
+        "age_groups": [
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "結合數位閱讀與徽章創作，引導民眾探索臺文館珍貴館藏，透過閱讀問答認識讀者類型，並親手製作專屬文學徽章，將閱讀感受融入日常生活。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60213",
+        "crawl_time": "2026-12-13T07:51:21"
+    },
+    {
+        "title": "2026六堆園區農事學堂—共下來割禾",
+        "category": "5.生態與大自然",
+        "activity_date": "2026/11/08",
+        "start_date": "2026-11-08",
+        "end_date": "2026-11-08",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "屏東縣",
+        "registration_date": "已額滿",
+        "location": "六堆客家文化園區 田園地景區",
+        "target_age": "大小朋友（全齡）",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "六堆客家文化園區舉辦「農事學堂—共下來割禾」，邀請大小朋友親手收割金黃稻穗，體驗傳統人工割禾、脫穀、風鼓機篩選與曬穀等古早農事，感受一粒米從田間到餐桌的歷程。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://thcdc.hakka.gov.tw/12205/12219/12218/175340/post",
+        "crawl_time": "2026-12-13T07:51:21"
+    },
+    {
+        "title": "一方花草｜蕉麻紙紗方巾絹印工坊",
+        "category": "手作DIY與才藝",
+        "activity_date": "請見活動網頁說明",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請至樹火紀念紙博物館官網線上報名",
+        "location": "樹火紀念紙博物館（104094 台灣台北市中山區長安東路二段68號）",
+        "target_age": "不限（親子或一般大眾）",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "樹火紀念紙博物館邀請藝術家李凱真帶領，將花草植物的姿態與蕉麻紙紗結合，體驗方巾絹印工坊手作課程。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.suhopaper.org.tw/線上活動報名",
+        "crawl_time": "2026-12-13T07:51:21"
+    },
+    {
+        "title": "紙的續篇－樹火季節特別計畫",
+        "category": "藝文展演",
+        "activity_date": "2026.11.01–2027.02.13",
+        "start_date": "2026-11-01",
+        "end_date": "2027-02-13",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請參見樹火紀念紙博物館官方網站或現場購票參觀",
+        "location": "台北市中山區長安東路二段68號（樹火紀念紙博物館二樓展區）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "《紙的續篇》關注紙在製作、展示與使用之間的轉變。本計畫將二樓展區轉化為結合展示、實作與交流的工作空間，邀請訪客透過觀看與親手製作，參與紙的下一段探索。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.suhopaper.org.tw/index.php?route=information/information&information_id=112",
+        "crawl_time": "2026-12-13T07:51:21"
     }
 ]
