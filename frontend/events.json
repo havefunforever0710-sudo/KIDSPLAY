@@ -32962,5 +32962,71 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.suhopaper.org.tw/index.php?route=information/information&information_id=112",
         "crawl_time": "2026-12-13T07:51:21"
+    },
+    {
+        "title": "「月光織戀」系列活動-戀戀流光水拓擴香石體驗",
+        "category": "手作DIY與才藝",
+        "activity_date": "更新日期：2026-06-24",
+        "start_date": "2026-06-24",
+        "end_date": "2026-06-24",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "詳見林本源園邸官方網站",
+        "location": "林本源園邸 (新北市板橋區西門街9號)",
+        "target_age": "不拘",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "林本源園邸舉辦「月光織戀」系列活動，進行戀戀流光水拓擴香石體驗，運用牡蠣殼粉製作擴香石，結合藝術、療癒與永續理念，讓香氣與色彩交織成獨一無二的作品。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.linfamily.ntpc.gov.tw/xmdoc/cont?xsmsid=0P003508122206281209&sid=0P293404052169758218",
+        "crawl_time": "2026-12-16T08:52:44"
+    },
+    {
+        "title": "TOMICA & PLARAIL交通慶典in TAIPEI",
+        "category": "2.藝文展演",
+        "activity_date": "2026/12/17 10:00 ~ 2027/03/01 18:00",
+        "start_date": "2026-12-17",
+        "end_date": "2027-03-01",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "可透過KKTIX、Klook或便利商店通路(Fami-Port、i-bon)購票，亦可於現場售票亭購買",
+        "location": "中正紀念堂一樓1展廳（台北市中正區中山南路21號）",
+        "target_age": "不限，未滿12歲兒童須由成人陪同",
+        "age_groups": [
+            "0-3歲",
+            "4-6歲",
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "日本超人氣大型交通世界登台！結合動態鐵道造景、經典小汽車與互動闖關的親子交通慶典。展區包含立體螺旋鐵道與城市道路大場景、TOMICA 50連發展示牆、PLARAIL火車鐵道展示，以及多項高人氣體驗闖關活動與豐富正版周邊商品。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
+        "crawl_time": "2026-12-16T08:52:44"
+    },
+    {
+        "title": "2026第11屆MAKAPAH美術獎及第17屆全國原住民族兒童繪畫創作比賽得獎作品展",
+        "category": "藝文展演",
+        "activity_date": "2026/11/28 09:00 ~ 2026/12/27 18:00",
+        "start_date": "2026-11-28",
+        "end_date": "2026-12-27",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免費參觀",
+        "location": "一樓藝廊（100012- 臺北市中正區中山南路21號）",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "展出第11屆MAKAPAH美術獎57件得獎作品，以及第17屆全國原住民族兒童繪畫創作比賽80件特優作品，展現豐富創作能量與原住民族文化傳承。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
+        "crawl_time": "2026-12-16T08:52:44"
     }
 ]
