@@ -33029,5 +33029,70 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
         "crawl_time": "2026-12-16T08:52:44"
+    },
+    {
+        "title": "116年「國館翠湖青少年戶外音樂會」",
+        "category": "藝文展演",
+        "activity_date": "116/01/16 ~ 116/12/11",
+        "start_date": "2027-01-16",
+        "end_date": "2027-12-11",
+        "recurring_days": [
+            6
+        ],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免報名，自由參觀",
+        "location": "國立國父紀念館（臺北市信義區仁愛路四段505號）翠湖畔",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "國立國父紀念館舉辦的青少年戶外音樂會，邀請各級學校管樂團、弦樂團及國樂團於翠湖畔進行精采演出，提供民眾與親子美好的音樂藝文體驗。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.yatsen.gov.tw/News_Content.aspx?n=6518&s=266549",
+        "crawl_time": "2026-12-17T00:43:25"
+    },
+    {
+        "title": "墨痕裡的靈光－主題特展",
+        "category": "藝文展演",
+        "activity_date": "長期展覽",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "現場參觀",
+        "location": "臺中文學館（403003臺中市西區樂群街38號）",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "以作家書寫臺中的生命經驗為主軸，呈現文化城繽紛多彩的不同面向，帶領民眾透過文學感受土地情懷與舊日情懷。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tlm.taichung.gov.tw/active/index.aspx?Parser=30,7,35",
+        "crawl_time": "2026-12-17T00:43:25"
+    },
+    {
+        "title": "<許你一抹澄澈>女性典藏作家的第一本書",
+        "category": "藝文展演",
+        "activity_date": "長期展覽",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "現場參觀",
+        "location": "臺中文學館（403003臺中市西區樂群街38號）",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "以女性典藏作家《我的初書時代》為起點，透過鏡面反射與重疊，映照出女性在平凡日常與生命轉折間的細膩心境。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tlm.taichung.gov.tw/active/index.aspx?Parser=30,7,35",
+        "crawl_time": "2026-12-17T00:43:25"
     }
 ];

@@ -1,5 +1,5 @@
 {
-    "last_index": 66,
+    "last_index": 71,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -691,7 +691,8 @@
             "https://www.yatsen.gov.tw/News_Content.aspx?n=6518&s=261211",
             "https://www.yatsen.gov.tw/News_Content.aspx?n=6519&s=261414",
             "https://www.yatsen.gov.tw/News_Content2.aspx?n=6680&s=262573",
-            "https://www.yatsen.gov.tw/News_Link_Card.aspx?n=6661&sms=14548"
+            "https://www.yatsen.gov.tw/News_Link_Card.aspx?n=6661&sms=14548",
+            "https://www.yatsen.gov.tw/News_Content.aspx?n=6518&s=266549"
         ],
         "https://culture.hccg.gov.tw/": [
             "https://hsinchucityfilm.kktix.cc/events/2026hsinchucityfilm",
@@ -703,7 +704,8 @@
             "https://www.tlm.taichung.gov.tw/latestevent/Details.aspx?Parser=9,5,124,,,,2070",
             "https://www.tlm.taichung.gov.tw/latestevent/Details.aspx?Parser=9,5,124,,,,2064",
             "https://www.tlm.taichung.gov.tw/tour/index.aspx?Parser=13,6,135",
-            "https://www.tlm.taichung.gov.tw/latestevent/Details.aspx?Parser=9,5,124,,,,2047"
+            "https://www.tlm.taichung.gov.tw/latestevent/Details.aspx?Parser=9,5,124,,,,2047",
+            "https://www.tlm.taichung.gov.tw/active/index.aspx?Parser=30,7,35"
         ],
         "https://www.bocach.gov.tw/": [
             "https://www.bocach.gov.tw/News_Content.aspx?n=19&sms=9967&s=54888"
