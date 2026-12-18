@@ -33094,5 +33094,71 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tlm.taichung.gov.tw/active/index.aspx?Parser=30,7,35",
         "crawl_time": "2026-12-17T00:43:25"
+    },
+    {
+        "title": "「第三屆香港人權作品展高雄站」系列活動：《我的小城故事》袖珍手工立體書工作坊與專場導覽",
+        "category": "藝文展演",
+        "activity_date": "2026.12.19 ~ 2027.01.10",
+        "start_date": "2026-12-19",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請至高雄市立歷史博物館網站線上報名",
+        "location": "高雄市立歷史博物館203多功能室 / 再見捌捌陸--臺灣眷村文化園區 轉角壹貳壹",
+        "target_age": "一般大眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "本活動包含專場導覽與《我的小城故事》袖珍手工立體書工作坊，由藝術家帶領以一張A4紙製作袖珍立體書，呈現香港不同年代場景，並引導學員動手創作屬於自己的故事與記憶。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.khm.org.tw/tw/event/detail/416",
+        "crawl_time": "2026-12-18T22:37:05"
+    },
+    {
+        "title": "舊打狗驛故事館-哈瑪星號駕駛室搭乘體驗",
+        "category": "職業體驗",
+        "activity_date": "2026.02.23 ~ 2026.12.31",
+        "start_date": "2026-02-23",
+        "end_date": "2026-12-31",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請至指定表單或網站報名",
+        "location": "舊打狗驛故事館月台（803003高雄市鹽埕區中正四路272號）",
+        "target_age": "７歲以上（7歲以下，必須由家長陪同來參加體驗）",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "在舊打狗驛故事館體驗哈瑪星號駕駛室搭乘，包含發車前導覽、於駕駛室內觀賞駕駛操作火車來回約15分鐘的特別體驗。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.khm.org.tw/tw/event/detail/349",
+        "crawl_time": "2026-12-18T22:37:05"
+    },
+    {
+        "title": "舊打狗驛故事館-濱濱有旅：哈瑪星文化行腳",
+        "category": "12.在地文化體驗",
+        "activity_date": "2026.05.17 ~ 2026.12.31",
+        "start_date": "2026-05-17",
+        "end_date": "2026-12-31",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "即日起至活動前一日 23:59 截止",
+        "location": "舊打狗驛故事館（高雄市鹽埕區中正四路272號）",
+        "target_age": "國中以上。國小六年級以下則需至少一位大人同行。",
+        "age_groups": [
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "由舊打狗驛故事館與打狗文史再興會社共同策劃，以百年前港都玄關為起點，漫步港濱市街，重溫海風拂來的時代輝煌。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.khm.org.tw/tw/event/detail/370",
+        "crawl_time": "2026-12-18T22:37:05"
     }
 ];
