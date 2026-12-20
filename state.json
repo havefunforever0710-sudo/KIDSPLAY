@@ -1,5 +1,5 @@
 {
-    "last_index": 86,
+    "last_index": 91,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -842,7 +842,8 @@
             "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26060409120121016",
             "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26042216133083574",
             "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
-            "https://cabcy.chiayi.gov.tw/web/cabcych/news_26100217164265707"
+            "https://cabcy.chiayi.gov.tw/web/cabcych/news_26100217164265707",
+            "https://cabcy.chiayi.gov.tw/web/cabcych/news_26112309265607058"
         ],
         "https://culture.tainan.gov.tw/": [
             "https://culture.tainan.gov.tw/active/index?Parser=99,3,31",

@@ -33463,5 +33463,26 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://event.hchcc.gov.tw/index.php?inter=reading_festival",
         "crawl_time": "2026-12-19T21:51:54"
+    },
+    {
+        "title": "「沓沓仔來，顛倒較緊！」 嘉義市母語生活節成果特展",
+        "category": "藝文展演",
+        "activity_date": "11月21日至11月29日",
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-29",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "嘉義市",
+        "registration_date": "自由入場，免預約",
+        "location": "西門交誼創新所1F（嘉義市）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "嘉義市母語生活節及培育台語家庭計畫成果特展，以「沓沓仔來，顛倒較緊！」為題，透過活動紀錄影像、文字、創作成果及互動體驗，帶領民眾感受台語在生活中的豐富樣貌與多元魅力。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://cabcy.chiayi.gov.tw/web/cabcych/news_26112309265607058",
+        "crawl_time": "2026-12-20T22:05:46"
     }
 ]
