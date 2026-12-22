@@ -33484,5 +33484,26 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://cabcy.chiayi.gov.tw/web/cabcych/news_26112309265607058",
         "crawl_time": "2026-12-20T22:05:46"
+    },
+    {
+        "title": "《 重回板橋543 》2D ─ 十一百造個展",
+        "category": "藝文展演",
+        "activity_date": "即日起開展，結束日期另行通知",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "自由參觀",
+        "location": "板橋435藝文特區 華江館（新北市板橋區中正路435號）",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "板橋435藝文特區展出《重回板橋543》2D個展，由十一百造透過2D彩繪創作重現過往板橋街景風貌與生活記憶，帶領觀者走進黑白線條勾勒的時光空間。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.435.culture.ntpc.gov.tw/xmdoc/cont?xsmsid=0I215519643908705938&sid=0Q190500932379257449",
+        "crawl_time": "2026-12-22T01:11:01"
     }
 ]
