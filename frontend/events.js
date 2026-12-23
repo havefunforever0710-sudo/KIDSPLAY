@@ -33506,5 +33506,155 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.435.culture.ntpc.gov.tw/xmdoc/cont?xsmsid=0I215519643908705938&sid=0Q190500932379257449",
         "crawl_time": "2026-12-22T01:11:01"
+    },
+    {
+        "title": "星姊姊說故事【歲末特別活動-兒童區天文闖關樂】",
+        "category": "知性與靜態學習",
+        "activity_date": "12月26日（六）14:00-15:00",
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-26",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "線上報名",
+        "location": "展示場二樓兒童區（111013 臺北市士林區基河路363號）",
+        "target_age": "幼稚園大班至國小三年級的孩童及其家長",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "天文館兒童區推出歲末特別活動，精心規劃5個好玩的關卡，讓親子一起闖關樂，挑戰成功即可獲得好禮！",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=0E6BAEEC10FCA40C",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "星空小鎮大冒險暨星夜套章活動",
+        "category": "藝文展演",
+        "activity_date": "12/1~3/1 每個開館日 09:30-16:00",
+        "start_date": "2026-12-01",
+        "end_date": "2027-03-01",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "現場參加",
+        "location": "1F特展室（臺北市士林區基河路363號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "臺北天文館舉辦「星塵之眼－看見不一樣的星空」跨年特展，包含星空小鎮大冒險與星夜套章活動，邀請大小朋友一同探索奧妙星空。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=3FE1E2986A748BFC",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "「夜訪天文館」探索活動",
+        "category": "知性與靜態學習",
+        "activity_date": "12/26 14:00~19:15",
+        "start_date": "2026-12-26",
+        "end_date": "2026-12-26",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "線上報名",
+        "location": "展示場、天文教室、宇宙劇場（臺北市士林區基河路363號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "臺北天文館聖誕跨年系列活動之一，帶領民眾深入探索天文館展示場與劇場。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=3FE1E2986A748BFC",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "特展親子活動《星塵印記－您的專屬星夜徽章 DIY》",
+        "category": "手作DIY與才藝",
+        "activity_date": "12/25~12/27、1/1~1/3 每個活動日 08:45~10:30 (共6梯次)",
+        "start_date": "2026-12-25",
+        "end_date": "2027-01-03",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "線上報名",
+        "location": "立體劇場、1F特展室（臺北市士林區基河路363號）",
+        "target_age": "親子",
+        "age_groups": [
+            "7-12歲",
+            "4-6歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "搭配特展舉辦的親子手作活動，讓小朋友動手製作專屬的星夜徽章DIY紀念品。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=3FE1E2986A748BFC",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "手機闖關活動",
+        "category": "動態體能",
+        "activity_date": "12/25~12/26、1/1~1/3 每個活動日 09:30~12:00, 13:30~16:00",
+        "start_date": "2026-12-25",
+        "end_date": "2027-01-03",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "線上報名",
+        "location": "展示場（臺北市士林區基河路363號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "於展示場內舉辦的手機闖關活動，透過趣味互動讓大小朋友認識天文知識。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=3FE1E2986A748BFC",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "宇宙尋寶地圖",
+        "category": "知性與靜態學習",
+        "activity_date": "12/27 09:30~12:00",
+        "start_date": "2026-12-27",
+        "end_date": "2026-12-27",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "線上報名",
+        "location": "展示場（臺北市士林區基河路363號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "宇宙尋寶地圖探索活動，引導親子在展示場中尋找天文寶藏。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=3FE1E2986A748BFC",
+        "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "12/24（四）【最大滿月快閃】活動",
+        "category": "5.生態與大自然",
+        "activity_date": "12月24日（四）19時至20時",
+        "start_date": "2026-12-24",
+        "end_date": "2026-12-24",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "民眾現場排隊透過望遠鏡觀賞超級滿月",
+        "location": "國父紀念館前廣場",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "臺北天文館將在國父紀念館前廣場辦理「最大滿月快閃」活動，現場設置望遠鏡並有專業人員講解，邀請民眾共賞年度最大滿月。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=AFDF62D165F79539",
+        "crawl_time": "2026-12-23T23:38:16"
     }
 ];
