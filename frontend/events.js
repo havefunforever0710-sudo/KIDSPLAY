@@ -33656,5 +33656,89 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tam.gov.taipei/News_Content.aspx?n=794B17A953424610&sms=9D72E82EC16F3E64&s=AFDF62D165F79539",
         "crawl_time": "2026-12-23T23:38:16"
+    },
+    {
+        "title": "「早鳥．找鳥」元旦活動",
+        "category": "5.生態與大自然",
+        "activity_date": "2027 年 1 月 1 日 07：30-10：30",
+        "start_date": "2027-01-01",
+        "end_date": "2027-01-01",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請見報名連結或現場參加",
+        "location": "臺北市立動物園（大門廣場、主軸步道、鳥園等），地址：116016 臺北市文山區新光路二段30號",
+        "target_age": "6歲以上 (部分活動對象規定)",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "臺北市立動物園舉辦元旦「早鳥．找鳥」活動，包含提早於07:30開園、與台北市野鳥學會合作的「超級早鳥隊」賞鳥活動（需事先報名），以及鳥園限定的打卡送限量小禮物活動，邀請民眾一同迎接新年。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.zoo.gov.taipei/News_Content.aspx?n=FF99E6A67512AD9B&sms=9D72E82EC16F3E64&s=B7E0007A2E3C390E",
+        "crawl_time": "2026-12-24T23:20:19"
+    },
+    {
+        "title": "海生館聖誕蝦趴，等你一起來開趴",
+        "category": "5.生態與大自然",
+        "activity_date": "2026年12月25日（五）至12月26日（六）",
+        "start_date": "2026-12-25",
+        "end_date": "2026-12-26",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "屏東縣",
+        "registration_date": "詳情請至國立海洋生物博物館查詢或現場參與",
+        "location": "國立海洋生物博物館 (944401 屏東縣車城鄉後灣村後灣路2號)",
+        "target_age": "大小朋友/全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "海生館推出「聖誕蝦趴」系列活動，包含聖誕帽尋寶任務、櫻花蝦標本創作、海洋劇場及海洋保育展，邀請大小朋友一起度過充滿知識與趣味的聖誕節。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.nmmba.gov.tw/News_Content.aspx?n=8929A8F90C63BDDF&s=282715B3920FF7E9",
+        "crawl_time": "2026-12-24T23:20:19"
+    },
+    {
+        "title": "《大海浮夢》I Dream of the Ocean 公播活動",
+        "category": "藝文展演",
+        "activity_date": "116年1月1日 下午2點整",
+        "start_date": "2027-01-01",
+        "end_date": "2027-01-01",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "基隆市",
+        "registration_date": "線上取票，額滿即止",
+        "location": "海科館國際會議廳 (教育中心入口進去後旁邊)",
+        "target_age": "普級 (適合全齡觀賞)",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "台灣首部海洋文學作家紀錄長片《大海浮夢》公播活動，以海洋文學家夏曼・藍波安為主角，呈現太平洋生命力與達悟文化傳承，活動包含約97分鐘影片播放與導演映後座談。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://nmmst.fonticket.com/ticket/w8b1daeEybaypgLz",
+        "crawl_time": "2026-12-24T23:20:19"
+    },
+    {
+        "title": "2027福羊報喜春節限定DIY活動",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "初二2/7(日)、初三2/8(一)、初四2/9(二)",
+        "start_date": "2027-02-07",
+        "end_date": "2027-02-09",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "基隆市",
+        "registration_date": "線上預約報名",
+        "location": "國立海洋科技博物館 主題館三樓 北火大廳",
+        "target_age": "一般民眾、親子家庭",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "國立海洋科技博物館推出春節限定DIY活動，提供「喜氣羊羊-彩繪吊飾」與「年年有魚-招財刷卡錢包」兩種方案，內含材料包及8K海洋劇場門票1張，陪伴親子歡度新年。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://nmmst.fonticket.com/ticket/9nxGMZg7klZgYq1l",
+        "crawl_time": "2026-12-24T23:20:19"
     }
 ];
