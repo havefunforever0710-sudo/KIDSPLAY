@@ -33739,5 +33739,95 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://nmmst.fonticket.com/ticket/9nxGMZg7klZgYq1l",
         "crawl_time": "2026-12-24T23:20:19"
+    },
+    {
+        "title": "116年【早安博物館：十三樂音香草療癒所】",
+        "category": "手作DIY與才藝",
+        "activity_date": "每周日 9:00-11:00",
+        "start_date": "2027-01-03",
+        "end_date": "2027-12-31",
+        "recurring_days": [
+            0
+        ],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "請於欲報名日期之7日前，致電本館 02-26191313 分機 603，由專人進行電話報名，不開放現場報名。",
+        "location": "新北市立十三行博物館（新北市八里區博物館路200號）",
+        "target_age": "自閉症星兒及其家屬",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "新北市立十三行博物館為自閉症星兒家庭規劃「早安博物館」活動，每週日提早開館提供低刺激環境。116年推出「十三樂音香草療癒所」課程，結合博物館導覽、樂音聆聽與製作四季香草花盆的免燒陶手作，達身心療癒效果。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.sshm.ntpc.gov.tw/xceventsnews/cont?xsmsid=0G250557655940640091&sid=0Q358427485024421953",
+        "crawl_time": "2026-12-26T22:36:58"
+    },
+    {
+        "title": "十三綠時尚：116年假日體驗活動",
+        "category": "手作DIY與才藝",
+        "activity_date": "2027-01-01 ~ 2027-12-31",
+        "start_date": "2027-01-01",
+        "end_date": "2027-12-31",
+        "recurring_days": [
+            6,
+            0
+        ],
+        "region": "北部",
+        "city": "新北市",
+        "registration_date": "每週六、日現場報名或依館方規定，當日3場（11:00、14:00、15:30），名額20人/場",
+        "location": "新北市立十三行博物館（新北市八里區博物館路200號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "以「八里生活製造所」為主題，結合博物館展示與在地文化，規劃四季手作體驗活動（海洋的記憶、河口的生命、史前的印記、土地的故事），融入自然與再生材料，帶領觀眾從手作中認識環境永續與歷史文化。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.sshm.ntpc.gov.tw/xceventsnews/cont?xsmsid=0G250557655940640091&sid=0Q348642272102244654",
+        "crawl_time": "2026-12-26T22:36:58"
+    },
+    {
+        "title": "奇美博物館特展《埃及之王：法老》暨親子主題導覽「法老探險隊」",
+        "category": "藝文展演",
+        "activity_date": "2027/01/21 ~ 2027/02/09",
+        "start_date": "2027-01-21",
+        "end_date": "2027-02-09",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "即日起官網與指定通路皆可購票，建議提前預約",
+        "location": "奇美博物館（717015 臺南市仁德區文華路二段66號）",
+        "target_age": "大小朋友",
+        "age_groups": [
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "奇美博物館大英博物館《埃及之王：法老》特展展期延長至2027/3/1。配合延展，寒假期間（1/21-2/9）特別加場推出親子主題導覽「法老探險隊」，透過任務型學習單與互動，帶領孩子在趣味中解開王室密碼。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.chimeimuseum.org/news/6b20bba4eef7a/detail",
+        "crawl_time": "2026-12-26T22:36:58"
+    },
+    {
+        "title": "蘭陽博物館115學年度「蘭博入校園」《寫在地底的歷史》",
+        "category": "6.知性與靜態學習",
+        "activity_date": "115年12月下旬起至116年1月19日",
+        "start_date": "2026-12-22",
+        "end_date": "2027-01-19",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "宜蘭縣",
+        "registration_date": "115年12月23日上午10時開放報名，採學校為單位統一報名",
+        "location": "各申請學校內",
+        "target_age": "5-7年級",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "蘭陽博物館推出入校課程《寫在地底的歷史》，帶領學生認識宜蘭五大考古遺址與文物體驗，從地底線索連結臺灣史前時代歷史，培養在地文化素養。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.lym.gov.tw/ch/press-releases/news/TSLymNews-000783/",
+        "crawl_time": "2026-12-26T22:36:58"
     }
 ]
