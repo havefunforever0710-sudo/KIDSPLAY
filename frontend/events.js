@@ -33830,5 +33830,457 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.lym.gov.tw/ch/press-releases/news/TSLymNews-000783/",
         "crawl_time": "2026-12-26T22:36:58"
+    },
+    {
+        "title": "《你看，有聲音！》主題繪本系列活動：繪本書展",
+        "category": "2.藝文展演",
+        "activity_date": "2026/10/11（二）-2027/1/10（日）",
+        "start_date": "2026-10-11",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "免費參觀",
+        "location": "高雄市立圖書館總館 B1國際繪本中心",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "高雄市立圖書館以「聲音」為主題選書，推出《你看，有聲音！》主題繪本系列活動，展示「圖畫裡的聲音」、「文字裡的聲音」、「說故事的聲音」等類別繪本，免費參觀。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "《你看，有聲音！》主題繪本系列活動：〈聽聽～看！〉LuLu老師說故事",
+        "category": "2.藝文展演",
+        "activity_date": "10/31（六） 15:00-16:00",
+        "start_date": "2026-10-31",
+        "end_date": "2026-10-31",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "免費參加／自由入場",
+        "location": "高雄市立圖書館總館 B1繪本廣場",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "配合《你看，有聲音！》主題繪本系列活動，由LuLu老師帶來精彩的說故事活動，帶領大小朋友一同打開眼睛聆聽故事裡的聲音。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "《你看，有聲音！》主題繪本系列活動：〈聽聽～看！〉佳伶老師說故事",
+        "category": "2.藝文展演",
+        "activity_date": "12/12（六） 15:00-16:00",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-12",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "免費參加／自由入場",
+        "location": "高雄市立圖書館總館",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "配合《你看，有聲音！》主題繪本系列活動，由佳伶老師帶來生動的說故事活動，感受聲音與繪本結合的魅力。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "《你看，有聲音！》主題繪本系列活動：〈讓\"偶\"來說話〉親子腹語工作坊",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "10/17（六） 14:00-16:00",
+        "start_date": "2026-10-17",
+        "end_date": "2026-10-17",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "10/6(二)10:00開放線上報名",
+        "location": "高雄市立圖書館總館 3F階梯閣樓",
+        "target_age": "6-12歲親子",
+        "age_groups": [
+            "7-12歲",
+            "4-6歲"
+        ],
+        "price_type": "付費",
+        "summary": "邀請腹語師小強帶領6-12歲親子一同參與腹語工作坊，透過偶的互動探索聲音與說話的趣味。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "《你看，有聲音！》主題繪本系列活動：〈你聽！誰躲在那裡？-搜集聲音小怪獸〉工作坊",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "11/21（六） 14:00-16:00",
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-21",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "11/6(五)10:00開放線上報名",
+        "location": "高雄市立圖書館總館 B1國際繪本中心 AR小間",
+        "target_age": "5歲以上一般讀者（5-18歲須由家長陪同參與）",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "由聲音藝術家吳修銘帶領，帶領大小讀者一起尋找與搜集生活中的各種聲音小怪獸，體驗聲音創作的奧妙。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【楠仔坑分館】用繪本認捌台語：台語意識培力",
+        "category": "手作DIY與才藝",
+        "activity_date": "01/09星期六14:00-15:30",
+        "start_date": "2026-01-09",
+        "end_date": "2026-01-09",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請至指定網址報名：https://ppt.cc/f2QIRx",
+        "location": "楠仔坑分館2樓書香教室（高雄市）",
+        "target_age": "小班至小六親子15組",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "本活動包含台語意識宣講、台語故事《十粒卵》及親子手作，提供台語家庭會員集點1.5點。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【文化中心分館】銀髮健身俱樂部第五期「銀享力青春行」課程",
+        "category": "動態體能",
+        "activity_date": "1/7-4/2",
+        "start_date": "2026-01-07",
+        "end_date": "2026-04-02",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "即日起開始受理現場報名，額滿為止",
+        "location": "高雄市文化中心分館",
+        "target_age": "65歲以上亞健康長輩",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "銀髮健身俱樂部第五期「銀享力青春行」課程，共計12週，歡迎65歲以上亞健康長輩踴躍報名參加。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "新興分館 閱讀起步走「豆豆水果派對」",
+        "category": "藝文展演",
+        "activity_date": "116/01/09 10-11",
+        "start_date": "2026-01-09",
+        "end_date": "2026-01-09",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請洽新興分館",
+        "location": "高雄市新興分館",
+        "target_age": "親子",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "新興分館舉辦閱讀起步走「豆豆水果派對」活動，歡迎親子一同參與。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【三民分館】花藝基礎課程",
+        "category": "手作DIY與才藝",
+        "activity_date": "116年1月8日、15日、22日（五）",
+        "start_date": "2026-01-08",
+        "end_date": "2026-01-22",
+        "recurring_days": [
+            5
+        ],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "歡迎報名參加",
+        "location": "高雄市三民分館",
+        "target_age": "一般民眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "用花妝點生活，讓日常充滿美好！三民分館舉辦花藝基礎課程，歡迎報名參加。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【寶珠分館×義永寺】咖啡系列課程",
+        "category": "手作DIY與才藝",
+        "activity_date": "116/01/09(六)、02/13(六)、03/13(六)",
+        "start_date": "2026-01-09",
+        "end_date": "2026-03-13",
+        "recurring_days": [
+            6
+        ],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請洽寶珠分館",
+        "location": "高雄市寶珠分館",
+        "target_age": "一般民眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "寶珠分館與義永寺合作舉辦2027年1－3月咖啡系列課程。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【李科永分館】大同醫院社區健康講座- 「腎」什麼能吃？腎臟病的飲食衛教",
+        "category": "知性與靜態學習",
+        "activity_date": "1月5日",
+        "start_date": "2026-01-05",
+        "end_date": "2026-01-05",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請洽李科永分館",
+        "location": "高雄市李科永紀念圖書館",
+        "target_age": "一般民眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "大同醫院社區健康講座，探討腎臟病的飲食衛教，歡迎參與。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【三民分館】Bookstart 閱讀起步走全台串聯活動",
+        "category": "藝文展演",
+        "activity_date": "1/10（日）10:00–11:00",
+        "start_date": "2026-01-10",
+        "end_date": "2026-01-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "歡迎0-3歲的親子報名參加",
+        "location": "高雄市三民分館",
+        "target_age": "0-3歲",
+        "age_groups": [
+            "0-3歲"
+        ],
+        "price_type": "免費",
+        "summary": "Bookstart 閱讀起步走全台串聯活動，陪孩子踏出閱讀的第一步！歡迎0-3歲的親子報名參加。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "Bookstart 閱讀起步走全台串聯活動：豆豆水果派對",
+        "category": "藝文展演",
+        "activity_date": "116年1月10日（日）上午 10:00－11:00",
+        "start_date": "2027-01-10",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "高雄市",
+        "registration_date": "請透過指定報名連結報名，限12組",
+        "location": "三民分館 1 樓兒童閱覽區",
+        "target_age": "0-3歲的小朋友及家長",
+        "age_groups": [
+            "0-3歲"
+        ],
+        "price_type": "免費",
+        "summary": "Bookstart 閱讀起步走全台串聯活動，今年舉辦「豆豆水果派對」，透過共讀與趣味延伸活動，陪孩子在感官探索與動手做中累積詞彙、練習表達，享受閱讀樂趣。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16631",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "2026《書予你的魔幻舞臺》聖誕系列活動",
+        "category": "7.節慶市集與綜合",
+        "activity_date": "115/12/05 ~ 116/01/10",
+        "start_date": "2026-12-05",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "詳見臺南市立圖書館官方網站或現場參與",
+        "location": "臺南市立圖書館新總館（臺南市永康區康橋大道255號）及周邊",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "臺南市立圖書館舉辦2026《書予你的魔幻舞臺》聖誕系列活動，包含聖誕點燈、人聲樂團演出、聖誕市集、小小消防員體驗、台語親子說故事比賽展及聖誕盲書展等豐富內容，適合親子一同參與。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.tnpl.tn.edu.tw/n15268543860476185469/n1Content",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "賴馬30週年繪本主題書展",
+        "category": "藝文展演",
+        "activity_date": "115年11月03日－116年01月03日",
+        "start_date": "2026-11-03",
+        "end_date": "2027-01-03",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "免報名，自由參觀",
+        "location": "總館 西屯區中科路2201號 (臺中市立圖書館總館 1F兒童閱覽區)",
+        "target_age": "兒童",
+        "age_groups": [
+            "0-3歲",
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "本次展覽以賴馬30年的繪本創作歷程為坐標，促進讀者走進充滿想像力與童趣的繪本世界，貫穿作品展示，認識賴馬原創的創作風格與豐富的藝術本質。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,26940,,,,,1",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【潭子分館】~孩子的藝術靜態展~",
+        "category": "藝文展演",
+        "activity_date": "116/1/2-116/2/3",
+        "start_date": "2027-01-02",
+        "end_date": "2027-02-03",
+        "recurring_days": [],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "自由參觀",
+        "location": "臺中市立圖書館 潭子分館 B1多功能活動室（臺中市潭子區）",
+        "target_age": "一般對象",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "展出孩子們在學習當中摸索的過程以及與社區共好的平面及立體作品，歡迎蒞臨觀展，感受永續藝術的重要及延續性。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,25647,,,,,2",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【羊毫迎春】開運揮毫贈春聯",
+        "category": "藝文展演",
+        "activity_date": "2027.01.23",
+        "start_date": "2027-01-23",
+        "end_date": "2027-01-23",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "請洽桃園市立圖書館大溪區圖書館",
+        "location": "大溪區圖書館",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "桃園市立圖書館大溪區圖書館舉辦【羊毫迎春】開運揮毫贈春聯活動，歡迎民眾參與索取春聯迎新春。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity?Filter%5B0%5D=&Filter%5B4%5D=12&Filter%5B1%5D=&Filter%5B2%5D=&Filter%5B3%5D=&keyword=",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "[大溪區說故事] 大溪區圖書館1月份說故事活動",
+        "category": "藝文展演",
+        "activity_date": "2027.01.09",
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-09",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "請洽桃園市立圖書館大溪區圖書館",
+        "location": "大溪區圖書館",
+        "target_age": "學齡前與國小兒童",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "大溪區圖書館辦理1月份說故事活動，帶領小朋友們進入精彩的繪本故事世界，培養閱讀興趣。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity?Filter%5B0%5D=&Filter%5B4%5D=12&Filter%5B1%5D=&Filter%5B2%5D=&Filter%5B3%5D=&keyword=",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【漫遊大溪而生的奇幻故事：《雨喃喃》新書分享會】",
+        "category": "藝文展演",
+        "activity_date": "2027.01.17",
+        "start_date": "2027-01-17",
+        "end_date": "2027-01-17",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "請洽桃園市立圖書館大溪區圖書館",
+        "location": "大溪區圖書館",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "大溪區圖書館舉辦《雨喃喃》新書分享會，帶領大小朋友漫遊大溪，聆聽在地發想的奇幻故事。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity?Filter%5B0%5D=&Filter%5B4%5D=12&Filter%5B1%5D=&Filter%5B2%5D=&Filter%5B3%5D=&keyword=",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【龜山活動】跟著桌遊去捷克！〈機密代號：裡應外合〉親子腦力激盪探索營",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "2027-01-16 10:00～2027-01-16 12:59",
+        "start_date": "2027-01-16",
+        "end_date": "2027-01-16",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "2026-12-16 12:00～2027-01-13 12:00 網路報名",
+        "location": "龜山分館1樓親子閱覽區（桃園市龜山區自強南路97號）",
+        "target_age": "國小3年級以上及家長",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "透過桌遊《機密代號：裡應外合》，親子化身默契搭檔，運用觀察、聯想與策略思考在解謎中激盪腦力，練習溝通表達與同理心，探索異國文化。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10418",
+        "crawl_time": "2026-12-27T22:45:30"
+    },
+    {
+        "title": "【總館活動】故宮真的好好玩—從出版授權到文物轉譯的繪本世界",
+        "category": "藝文展演",
+        "activity_date": "2027年1月9日（六）14:00－15:30",
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-09",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "桃園市",
+        "registration_date": "即日起至2027年1月9日（六）13:00止，請至活動網址報名",
+        "location": "桃園市立圖書館總館 1樓微光廳（桃園市桃園區南平路303號1樓）",
+        "target_age": "對繪本與故宮文物有興趣之親子與讀者",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "邀請藝術家陳又凌與故宮科長林慧嫻分享《故宮好好玩》系列繪本，帶領大小朋友透過創意繪畫與故事轉譯，輕鬆親近故宮歷史文物。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.typl.gov.tw/zh-tw/Activity/Content/10401",
+        "crawl_time": "2026-12-27T22:45:30"
     }
 ];

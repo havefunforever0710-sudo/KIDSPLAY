@@ -1,5 +1,5 @@
 {
-    "last_index": 18,
+    "last_index": 23,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -228,7 +228,10 @@
             "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16427",
             "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16428",
             "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16360",
-            "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16504"
+            "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16504",
+            "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16379",
+            "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16636",
+            "https://www.ksml.edu.tw/LibNews/Details.aspx?Parser=9,4,33,,,,16631"
         ],
         "https://www.tnpl.tn.edu.tw/": [
             "https://www.tnpl.tn.edu.tw/n14943237246847044508/n1Content",
@@ -248,7 +251,8 @@
             "https://www.tnpl.tn.edu.tw/za5477429751718017438/n1Content",
             "https://www.tnpl.tn.edu.tw/za5487064514401392671/n1Content",
             "https://www.tnpl.tn.edu.tw/za5149193798019042800/n1Content",
-            "https://www.tnpl.tn.edu.tw/za5180742576230042940/n1Content"
+            "https://www.tnpl.tn.edu.tw/za5180742576230042940/n1Content",
+            "https://www.tnpl.tn.edu.tw/n15268543860476185469/n1Content"
         ],
         "https://www.library.taichung.gov.tw/": [
             "https://gov.tw/rG7",
@@ -277,7 +281,9 @@
             "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,23966,,,,,2",
             "https://www.library.taichung.gov.tw/latestevent/details?Parser=9,3,40,27,,,1996",
             "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,26688,,,,,1",
-            "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,27154,,,,,1"
+            "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,27154,,,,,1",
+            "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,26940,,,,,1",
+            "https://www.library.taichung.gov.tw/active/details?Parser=9,3,39,27,,,25647,,,,,2"
         ],
         "https://www.typl.gov.tw/": [
             "https://www.typl.gov.tw/zh-tw/Activity/Content/9550?Preview=1147-0E6011C6250F4A999B4C9EA64B6BD6A0&httproute=True",
@@ -303,7 +309,10 @@
             "https://www.typl.gov.tw/zh-tw/Activity/Content/10142",
             "https://www.typl.gov.tw/zh-tw/Activity/Content/10311",
             "https://www.typl.gov.tw/zh-tw/Activity/Content/10143",
-            "https://www.typl.gov.tw/zh-tw/Activity/Content/10402"
+            "https://www.typl.gov.tw/zh-tw/Activity/Content/10402",
+            "https://www.typl.gov.tw/zh-tw/Activity?Filter%5B0%5D=&Filter%5B4%5D=12&Filter%5B1%5D=&Filter%5B2%5D=&Filter%5B3%5D=&keyword=",
+            "https://www.typl.gov.tw/zh-tw/Activity/Content/10418",
+            "https://www.typl.gov.tw/zh-tw/Activity/Content/10401"
         ],
         "https://www.library.ntpc.gov.tw/": [
             "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=676dc4baa46342eb8f07ce41024eddf1",
