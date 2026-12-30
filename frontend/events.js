@@ -34525,5 +34525,91 @@ const dynamicEvents = [
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.tapo.gov.taipei/News_Content.aspx?n=34C47A41C78AB210&sms=9A0025CA3D7482D6&s=F455466D379796E9",
         "crawl_time": "2026-12-29T02:08:32"
+    },
+    {
+        "title": "布丁狗 30 周年快閃店",
+        "category": "2.藝文展演",
+        "activity_date": "2026/12/30（三）–  2027/3/1（一）",
+        "start_date": "2026-12-30",
+        "end_date": "2027-03-01",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免費入場，現場依序排隊入場",
+        "location": "松山文創園區 南向製菸工廠西側 (110055 台北市信義區光復南路133號)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "慶祝布丁狗迎來30週年，松山文創園區舉辦「布丁狗 30 週年快閃店」，現場結合可愛療癒的參觀體驗，並推出多款限定商品與拍貼機等互動設備，免費參觀。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
+        "crawl_time": "2026-12-30T00:04:44"
+    },
+    {
+        "title": "《今天，我在非洲上學》沉浸式教育體驗展",
+        "category": "藝文展演",
+        "activity_date": "2026/12/31（四）－2027/01/03（日）、2027/01/08（五）－2027/01/10（日）",
+        "start_date": "2026-12-31",
+        "end_date": "2027-01-10",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免費參觀，無須事先報名，採自由入場",
+        "location": "松山文創園區｜文創交流中心 W209（二樓）（110055 台北市信義區光復南路133號）",
+        "target_age": "親子共同參與，建議年紀較小的孩童由家長陪同",
+        "age_groups": [
+            "4-6歲",
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "舊鞋救命攜手全家便利商店打造非洲偏鄉上學日常展覽！透過角色扮演、取水體驗、雨聲教室及積木共築教室等互動，邀請親子共遊共學，探索教育的意義。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/9aad8a2c-3095-4ce4-96d6-fc8fbd624e28",
+        "crawl_time": "2026-12-30T00:04:44"
+    },
+    {
+        "title": "《小魔女 DoReMi》MAHO 堂魔法雜貨店 POP-UP",
+        "category": "藝文展演",
+        "activity_date": "2026/12/31 (四) – 2027/03/15 (一)",
+        "start_date": "2026-12-31",
+        "end_date": "2027-03-15",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "免費入場，無須購票。現場將視人潮狀況啟動抽號碼牌入場機制。",
+        "location": "松山文創園區 北向製菸工廠（西側）（110055 台北市信義區光復南路133號）",
+        "target_age": "不限年齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "《小魔女 DoReMi》快閃店重現動畫經典場景，集結超過百項限定周邊、三大手作體驗、趣味機台及魔法福引，邀請大小朋友重返童年魔法世界！",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.songshanculturalpark.org/exhibition/activity/01b82a74-64bc-4587-b9c9-5674f2564105",
+        "crawl_time": "2026-12-30T00:04:44"
+    },
+    {
+        "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+        "category": "藝文展演",
+        "activity_date": "2026/12/30 ~ 2027/02/21 11:00 ~ 19:00",
+        "start_date": "2026-12-30",
+        "end_date": "2027-02-21",
+        "recurring_days": [],
+        "region": "北部",
+        "city": "台北市",
+        "registration_date": "請參考現場或主辦單位公告",
+        "location": "西7-2館 (10058台北市中正區八德路一段一號 華山1914文化創意產業園區)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "迎接 2027 羊年，多納藝術邀請日本藝術家大石曉規（Akinori Oishi）展出《好事成群》新春個展，以充滿童趣的線條與招牌微笑小人物，帶領觀眾與動物夥伴們一起迎接幸福滿滿的一年！適合闔家參觀。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
+        "crawl_time": "2026-12-30T00:04:44"
     }
 ];
