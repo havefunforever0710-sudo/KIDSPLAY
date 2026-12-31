@@ -34610,5 +34610,30 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
         "crawl_time": "2026-12-30T00:04:44"
+    },
+    {
+        "title": "116年1~6月「英語故事屋」及「大鵬老師說故事」",
+        "category": "藝文展演",
+        "activity_date": "2027-01-17(日) 00時00分 ~ 2027-06-20(日) 00時00分",
+        "start_date": "2027-01-17",
+        "end_date": "2027-06-20",
+        "recurring_days": [
+            0
+        ],
+        "region": "中部",
+        "city": "台中市",
+        "registration_date": "自由入場，免費參加，不需事先報名",
+        "location": "B1藝享空間 (411012 臺中市太平區大興路201號)",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡",
+            "4-6歲",
+            "7-12歲"
+        ],
+        "price_type": "免費",
+        "summary": "屯區藝文中心每月辦理「英語故事屋」及「大鵬老師說故事」，以故事及表演激發孩子想像力與創造力，促進全人發展。免費自由入場。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.ttdac.taichung.gov.tw/nc5147654564608943045/ncArticleContent",
+        "crawl_time": "2026-12-31T00:18:05"
     }
 ]
