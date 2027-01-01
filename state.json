@@ -1,5 +1,5 @@
 {
-    "last_index": 38,
+    "last_index": 43,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -527,7 +527,8 @@
             "https://www.gep.ntpc.gov.tw/xceventsnews/cont?xsmsid=0G266496700270752519&sid=0O308760664010107466",
             "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q187376323120985978",
             "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q306396370646040285",
-            "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q306403841318020779"
+            "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q306403841318020779",
+            "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246366358734295125&sid=0Q330410817326460907"
         ],
         "https://www.nmh.gov.tw/": [
             "https://www.nmh.gov.tw/News_actives.aspx?n=6990&sms=13323",
@@ -551,7 +552,9 @@
             "https://www.moca.taipei/tw/ExhibitionAndEvent/Events",
             "https://www.moca.taipei/tw/ExhibitionAndEvent/Info/2026%E9%97%9C%E6%B8%A9%E5%9C%8B%E9%9A%9B%E5%8B%95%E7%95%AB%E7%AF%80X%E5%8F%B0%E5%B1%B1%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%B3%E2%94%80%E8%97%9D%E8%A1%B3%E4%B8%B2%E8%81%AF%E8%A8%88%E5%B9%AB",
             "https://www.mocataipei.org.tw/tw/ExhibitionAndEvent/Info/2026關渡國際動畫節X台北當代藝術館─藝術串聯計劃",
-            "https://www.moca.taipei/tw/ExhibitionAndEvent/Info/2026%E9%97%9C%E6%B8%A1%E5%9C%8B%E9%9A%9B%E5%8B%95%E7%95%AB%E7%AF%80X%E5%8F%B0%E5%8C%97%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93%E9%A4%A8%E2%94%80%E8%97%9D%E8%A1%93%E4%B8%B2%E8%81%AF%E8%A8%88%E5%8A%83"
+            "https://www.moca.taipei/tw/ExhibitionAndEvent/Info/2026%E9%97%9C%E6%B8%A1%E5%9C%8B%E9%9A%9B%E5%8B%95%E7%95%AB%E7%AF%80X%E5%8F%B0%E5%8C%97%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93%E9%A4%A8%E2%94%80%E8%97%9D%E8%A1%93%E4%B8%B2%E8%81%AF%E8%A8%88%E5%8A%83",
+            "https://www.moca.taipei/tw/ExhibitionAndEvent/Events",
+            "https://www.mocataipei.org.tw/tw/ExhibitionAndEvent/Info/當代館，晚點見：2026`12`31全日系列活動"
         ],
         "https://www.museum.org.tw/": [],
         "https://www.nmp.gov.tw/": [
