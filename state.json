@@ -1,5 +1,5 @@
 {
-    "last_index": 43,
+    "last_index": 48,
     "visited_urls": {
         "https://www.tam.gov.taipei/": [
             "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=CFC0DF7EB3DD057E",
@@ -570,7 +570,9 @@
             "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60379",
             "https://www.nmp.gov.tw/News_Content.aspx?n=8869&s=257880",
             "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60385",
-            "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60384"
+            "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60384",
+            "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=30094",
+            "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60386"
         ],
         "https://www.nmtl.gov.tw/": [
             "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60138",
@@ -591,7 +593,10 @@
             "https://www.nmtl.gov.tw/News_Actives_photo.aspx?n=3825&sms=13367",
             "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60132",
             "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=266197",
-            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60213"
+            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60213",
+            "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=267176",
+            "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60211",
+            "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=267116"
         ],
         "https://thcdc.hakka.gov.tw/": [
             "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/12420/153221/167679/",
@@ -618,7 +623,9 @@
             "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/12420/153221/175389/",
             "https://thcdc.hakka.gov.tw/12205/12214/12215/175884/post",
             "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12322/12419/28646/172189/",
-            "https://thcdc.hakka.gov.tw/12205/12219/12218/175340/post"
+            "https://thcdc.hakka.gov.tw/12205/12219/12218/175340/post",
+            "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12321/12323/28645/179581/",
+            "https://thcdc.hakka.gov.tw/12205/12219/12218/178246/post"
         ],
         "https://ssl.thcp.org.tw/": [
             "https://ssl.thcp.org.tw/events/1630",

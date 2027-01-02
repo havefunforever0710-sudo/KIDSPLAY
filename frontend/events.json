@@ -34701,5 +34701,164 @@
         "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
         "source_url": "https://www.mocataipei.org.tw/tw/ExhibitionAndEvent/Info/當代館，晚點見：2026`12`31全日系列活動",
         "crawl_time": "2026-12-31T23:58:15"
+    },
+    {
+        "title": "南科考古館「考古小學堂」學校暨團體套裝行程預約",
+        "category": "手作DIY與才藝",
+        "activity_date": "平日週二至週五",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [
+            2,
+            3,
+            4,
+            5
+        ],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請最遲於參觀前2週預約，請來電(06)5050905轉8101、8102或分機8528沈先生預約",
+        "location": "南科考古館 地址：74147臺南市新市區南科三路10號",
+        "target_age": "幼兒園~全年齡",
+        "age_groups": [
+            "0-3歲",
+            "4-6歲",
+            "7-12歲",
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "南科考古館「考古小學堂」學校暨團體套裝行程體驗，包含桌遊學考古、手作DIY、學校學習活動等。適合20人以上團體、學校、補習班報名。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=30094",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "【南科考古館】小小文物整飭人員體驗活動",
+        "category": "1.職業體驗",
+        "activity_date": "116/1/16 (六) 10:00-12:00",
+        "start_date": "2027-01-16",
+        "end_date": "2027-01-16",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "2027/01/06 12:00 ~ 2027/01/15 17:00",
+        "location": "南科考古館 一樓後方教室 (台南市新市區南科路三10號)",
+        "target_age": "活動1/16當日，年滿6歲～9歲之孩童",
+        "age_groups": [
+            "7-12歲"
+        ],
+        "price_type": "付費",
+        "summary": "歡迎孩子來館體驗博物館工作、探索自我，換上白袍一起體驗小小文物整飭人員日常！可獲得文物保存盒及人面陶偶Q妹DIY成品。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=60386",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "神采飛羊 文學走春好運來 國立臺灣文學館2027新春活動",
+        "category": "藝文展演",
+        "activity_date": "2027/01/01 ~ 2027/02/28",
+        "start_date": "2027-01-01",
+        "end_date": "2027-02-28",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "現場參與，無需事先報名",
+        "location": "國立臺灣文學館臺南本館、臺灣文學基地及臺灣文學糧倉",
+        "target_age": "不限年齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "國立臺灣文學館推出2027羊年新春系列活動，串聯臺南、臺北三處文學場館，包含拍照打卡、解謎闖關、趣味集章、臺語任務挑戰及繪本說故事等，邀請親子一同走春迎新春拿好禮。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=267176",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "太陽國度的故事大冒險──西班牙主題書展",
+        "category": "藝文展演",
+        "activity_date": "2026/11/24 09:00 ~ 2027/03/21 17:00",
+        "start_date": "2026-11-24",
+        "end_date": "2027-03-21",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "請參閱主辦單位相關說明",
+        "location": "國立臺灣文學館 B1文學樂園（臺南市中西區中正路1號）",
+        "target_age": "不限",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "文學樂園推出「太陽國度的故事大冒險──西班牙主題書展」，展出西班牙繪本與《堂吉訶德》中譯版等知名文學作品，邀請大小讀者一同展開故事冒險。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=60211",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "2027新春活動-「咩力四射－小羊集章趣」",
+        "category": "節慶市集與綜合",
+        "activity_date": "1月1日至2月10日",
+        "start_date": "2027-01-01",
+        "end_date": "2027-02-10",
+        "recurring_days": [],
+        "region": "南部",
+        "city": "台南市",
+        "registration_date": "至服務臺領取「新年集章卡」參與指定活動集章",
+        "location": "國立臺灣文學館、臺灣文學基地及臺灣文學糧倉",
+        "target_age": "全齡",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "免費",
+        "summary": "羊年走春趣！1月1日至2月10日在臺文館、臺文基地及文學糧倉舉辦集章活動，聽故事、看導覽集滿指定條件即可兌換明信片、紙膠帶、神采飛羊盒等好禮。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://www.nmtl.gov.tw/News_Content.aspx?n=3891&s=267116",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "116年度1-3月教育推廣課程(現場報名)",
+        "category": "手作DIY與才藝",
+        "activity_date": "2027/01/02 09:30~2027/03/28 16:00",
+        "start_date": "2027-01-02",
+        "end_date": "2027-03-28",
+        "recurring_days": [
+            6,
+            0
+        ],
+        "region": "中部",
+        "city": "苗栗縣",
+        "registration_date": "現場報名",
+        "location": "臺灣客家文化館/B1研習教室 (苗栗縣銅鑼鄉九湖村銅科南路6號)",
+        "target_age": "一般民眾",
+        "age_groups": [
+            "全齡"
+        ],
+        "price_type": "付費",
+        "summary": "臺灣客家文化館舉辦116年度1-3月教育推廣課程，包含剪紙相框、福菜瓶、火旁龍風鈴、炭盆怎麼栽等手作項目，帶領民眾體驗客家傳統文化與生活智慧。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://thcdc.hakka.gov.tw/onlineservice/1362/1394/12321/12323/28645/179581/",
+        "crawl_time": "2027-01-02T00:26:46"
+    },
+    {
+        "title": "菸樓礱間推廣活動—六堆磅米(米呈)DIY",
+        "category": "4.手作DIY與才藝",
+        "activity_date": "11/21",
+        "start_date": null,
+        "end_date": null,
+        "recurring_days": [],
+        "region": "南部",
+        "city": "屏東縣",
+        "registration_date": "活動已圓滿落幕",
+        "location": "六堆客家文化園區",
+        "target_age": "親子",
+        "age_groups": [
+            "7-12歲",
+            "4-6歲"
+        ],
+        "price_type": "免費",
+        "summary": "六堆園區舉辦磅米𥺆DIY體驗，結合米食文化故事與現代創意，讓親子一同動手做繽紛米香棒棒，體驗客庄傳統好滋味。",
+        "image": "https://images.unsplash.com/photo-1542840410-3092f99611a3?w=800&q=80",
+        "source_url": "https://thcdc.hakka.gov.tw/12205/12219/12218/178246/post",
+        "crawl_time": "2027-01-02T00:26:46"
     }
 ]
